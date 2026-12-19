@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Putos Awards 2026 · II edición</title>
+<meta name="description" content="Conoce a la anfitriona de los Putos Awards 2026 y vota las fechas que mejor te vienen para la gala.">
+<link rel="icon" href="assets/luna.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="config.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="inicio">
+<header><div class="wrap">
+<a class="logo" href="#inicio"><img src="assets/luna.svg" alt="" width="40" height="40">Putos Awards <span>2026</span></a>
+<nav><a href="#anfitriona">Anfitriona</a><a href="#votacion">Votación</a></nav>
+<a class="vote" href="https://forms.gle/gWy4vSudGQbK8hRRA" target="_blank" rel="noopener">Votar ahora <svg viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div></header>
+<main>
+<section id="anfitriona">
+<img class="portrait" src="assets/marquise.webp" alt="La marquesa con su abanico de fases lunares" fetchpriority="high">
+<div class="wrap">
+<div class="eyebrow">Anfitriona de la gala</div>
+<h1>La Marquise<br>Sabrienne Morgane<br><em>de Noctélune</em></h1>
+<p>«Os espero en la segunda edición de los Putos Awards.<br>Solo falta que os pongáis de acuerdo en la fecha.»</p>
+<a class="cta" href="#votacion"><svg viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="14" rx="2"/><path d="M6 2v4m8-4v4M2 9h16"/></svg>Ver fechas <svg viewBox="0 0 20 20"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a>
+</div>
+</section>
+<section id="votacion">
+<div class="ornament" aria-hidden="true"><span>✦</span><img src="assets/luna.svg" width="32" height="32" alt=""><span>✦</span></div>
+<div class="wrap">
+<div class="eyebrow">Votación de fechas</div>
+<h2>¿Cuándo nos vemos?</h2>
+<p>Marca en <a href="https://forms.gle/gWy4vSudGQbK8hRRA" target="_blank" rel="noopener">Google Forms</a> todos los días que te vengan bien.</p>
+<div id="status" role="status">Calendario de la gala</div>
+<div id="leader"></div>
+<div class="panels">
+<article><h3>Disponibilidad</h3><div class="range">21 dic 2026 — 10 ene 2027</div>
+<div id="week"></div><div id="grid"></div>
+<p id="detail" aria-live="polite"></p></article>
+<article><h3>Fechas más votadas</h3><div id="summary" class="range"></div>
+<div id="list"><p>El recuento aún no está disponible.</p></div>
+<button hidden id="more" aria-controls="list" aria-expanded="false">Ver los 21 días ↓</button></article>
+</div><div id="stamp"></div>
+</div>
+</section>
+</main>
+<footer class="wrap">Putos Awards 2026 &nbsp; ✦ &nbsp; II edición<a href="#inicio">Volver arriba ↑</a></footer>
+</body></html>
